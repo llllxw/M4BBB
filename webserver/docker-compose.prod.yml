@@ -1,0 +1,42 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    environment:
+      M4BBB_MODEL_MODE: ${M4BBB_MODEL_MODE:-real}
+      M4BBB_DEVICE: ${M4BBB_DEVICE:-cpu}
+      M4BBB_REAL_PYTHON: python
+      M4BBB_CODE_DIR: /opt/m4bbb/code
+      M4BBB_INFER_SCRIPT: /opt/m4bbb/code/infer.py
+      M4BBB_IG_SCRIPT: /app/scripts/live_graph_atom_ig.py
+      M4BBB_WEIGHTS_DIR: /opt/m4bbb/weights
+      M4BBB_SMILES_ENCODER_PATH: /opt/m4bbb/molformer
+      M4BBB_DESCRIPTOR_STATS_PATH: /opt/m4bbb/descriptors/rdkit_descriptors_stats.pkl
+      M4BBB_UNIMOL_CACHE_PATH: /opt/m4bbb/unimol/unimolv2_84m_embeddings.pkl
+      M4BBB_TRAINING_DATASET: /opt/m4bbb/data/Dataset.csv
+      M4BBB_TEMPERATURE_SUMMARY: /opt/m4bbb/calibration/temperature_fit_summary.tsv
+      M4BBB_OOF_PREDICTIONS: /opt/m4bbb/weights/cv5_oof_predictions_with_meta_valid.tsv
+      M4BBB_UMAP_POSITIVE_COORDS: /opt/m4bbb/umap/umap_positive_train_vs_external_coordinates.tsv
+      M4BBB_UMAP_NEGATIVE_COORDS: /opt/m4bbb/umap/umap_negative_train_vs_external_coordinates.tsv
+      M4BBB_REAL_BATCH_SIZE: ${M4BBB_REAL_BATCH_SIZE:-32}
+      M4BBB_IG_STEPS: ${M4BBB_IG_STEPS:-8}
+    volumes:
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/code:/opt/m4bbb/code:ro
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/weights:/opt/m4bbb/weights:ro
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/molformer:/opt/m4bbb/molformer:ro
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/descriptors:/opt/m4bbb/descriptors:ro
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/unimol:/opt/m4bbb/unimol:ro
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/data:/opt/m4bbb/data:ro
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/calibration:/opt/m4bbb/calibration:ro
+      - ${M4BBB_RUNTIME_ROOT:-/srv/m4bbb_runtime}/umap:/opt/m4bbb/umap:ro
+    ports:
+      - "${M4BBB_BACKEND_PORT:-8000}:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.prod
+    ports:
+      - "${M4BBB_FRONTEND_PORT:-80}:80"
+    depends_on:
+      - backend

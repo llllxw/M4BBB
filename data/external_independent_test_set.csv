@@ -1,0 +1,52 @@
+﻿No.,Compound name,Molecular formula,Reference/source
+1,ACT001 (DMAMCL),C17H27NO3,ACT001 BBB literature; PubChem CID 52939461
+2,BIIB122 / DNL151,C18H22F3N9,BIIB122/DNL151; PubChem CID 132232498
+3,Blarcamesine,C19H23NO,PubChem CID 9882189
+4,DNL343,C20H19ClF3N3O4,"Craig et al., 2024; DNL343 ALS clinical report"
+5,Darigabat,C22H21FN4O3S,PubChem CID 76287260
+6,Emraclidine,C20H21F3N4O,Phase 1b schizophrenia trial; PubChem CID 140830653
+7,Fenebrutinib,C37H44N8O4,Roche FENopta/FENtrepid; PubChem CID 86567195
+8,Iclepertin,C20H18F6N2O5S,CONNEX phase III; PubChem CID 155259577
+9,Lerociclib,C26H34N8O,PubChem CID 86269224
+10,Masupirdine,C21H24BrN3O3S,PubChem CID 10073773
+11,Minzasolmin,C23H31N5OS,npj Parkinson disease; PubChem CID 118279413
+12,Neladalkib,C23H22ClFN6O,NVL-655 Cancer Discovery; PubChem CID 164718816
+13,Paxalisib,C18H22N8O2,CTNI-44 / GDC-0084; PubChem CID 57384863
+14,Relutrigine (PRAX-562),C15H11F6N5O2,Praxis; PubChem CID 147075611
+15,Repotrectinib,C18H18FN5O2,TRIDENT-1 / NEJM; PubChem CID 135565923
+16,Risvodetinib,C33H34N8O2,JPD phase I / PubChem CID 122650693
+17,Safusidenib,C25H18Cl3FN2O4,IDH-mutant glioma review; PubChem CID 130306983
+18,Silevertinib,C30H30ClFN6O2,BDTX-1535 clinical trial; PubChem CID 156071569
+19,Simufilam,C15H21N3O,PubChem CID 46195331
+20,Soticlestat,C23H23N3O2,PubChem CID 73437845
+21,Taletrectinib,C23H24FN5O,FDA; PubChem CID 72202474
+22,Tovorafenib,C17H12Cl2F3N7O2S,Tovorafenib first approval / phase 1; PubChem CID 25161177
+23,Ulotaront,C9H13NOS,PubChem CID 89532783
+24,Vorasidenib,C14H13ClF6N6,Mellinghoff et al.; PubChem CID 117817422
+25,Zidesamtinib,C22H22FN7O,NVL-520 Cancer Discovery; PubChem CID 166560233
+26,Zorifertinib,C22H23ClFN5O3,AZD3759 CNS metastasis protocol/JCO; PubChem CID 78209992
+27,Zotiraciclib,C23H24N4O,Glioma clinical literature; PubChem CID 16739650
+28,Aclidinium,C26H30NO4S2+,quaternary antimuscarinic
+29,Amikacin,C22H43N5O13,aminoglycoside / poor CNS penetration
+30,Atenolol,C14H22N2O3,hydrophilic beta blocker
+31,Bethanechol,C7H17N2O2+,quaternary cholinergic agonist
+32,Daptomycin,C72H101N17O26,lipopeptide / poor CNS penetration
+33,Domperidone,C22H24ClN5O2,peripheral D2 antagonist
+34,Edrophonium,C10H16NO+,quaternary AChE inhibitor
+35,Fexofenadine,C32H39NO4,P-gp substrate / low CNS antihistamine
+36,Gentamicin,C21H43N5O7,aminoglycoside / poor CNS penetration
+37,Glycopyrrolate,C19H28BrNO3,quaternary antimuscarinic
+38,Ipratropium,C20H30NO3+,quaternary antimuscarinic
+39,Naldemedine,C32H34N4O6,PAMORA / polar side chain
+40,Naloxegol,C34H53NO11,PAMORA / PEGylated
+41,Neostigmine,C12H19N2O2+,quaternary AChE inhibitor
+42,Pancuronium,C35H60N2O4+2,quaternary neuromuscular blocker
+43,Propantheline,C23H30NO3+,quaternary antimuscarinic
+44,Pyridostigmine,C9H13N2O2+,quaternary AChE inhibitor
+45,Rocuronium,C32H53N2O4+,quaternary neuromuscular blocker
+46,Sugammadex,C72H112O48S8,large polar cyclodextrin / peripheral reversal agent
+47,Tiotropium,C19H22NO4S2+,quaternary antimuscarinic
+48,Tobramycin,C18H37N5O9,aminoglycoside / poor CNS penetration
+49,Trospium,C25H30NO3+,quaternary antimuscarinic
+50,Vancomycin,C66H75Cl2N9O24,glycopeptide / poor CSF penetration
+51,Vecuronium,C34H57N2O4+,quaternary neuromuscular blocker

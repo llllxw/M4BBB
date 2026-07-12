@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Generated data, checkpoints, model assets, and reports
+data/processed*/
+data/embeddings*/
+data/**/*.pkl
+data/**/*.pt
+data/**/*.npy
+data/**/*.npz
+models/
+results/
+logs/
+outputs/
+wandb/
+catboost_info/
+
+# Web frontend build artifacts
+webserver/frontend/node_modules/
+webserver/frontend/dist/
+webserver/frontend/tsconfig.tsbuildinfo
+
+# Runtime logs
+*.log

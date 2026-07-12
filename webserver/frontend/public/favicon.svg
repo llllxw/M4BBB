@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="M4BBB">
+  <defs>
+    <linearGradient id="m4bbb-blue" x1="10" y1="8" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="m4bbb-green" x1="14" y1="50" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#15b8a6"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="54" height="54" rx="16" fill="url(#m4bbb-blue)"/>
+  <path d="M17 44V20h7l8 13.5L40 20h7v24h-7V31.5l-5.7 9.4h-4.6L24 31.5V44h-7z" fill="#fff"/>
+  <path d="M16 50c8-4.2 24-4.2 32 0" fill="none" stroke="url(#m4bbb-green)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="48" cy="50" r="3.5" fill="#fff"/>
+</svg>

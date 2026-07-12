@@ -1,0 +1,6 @@
+compound_id,name,smiles
+EX1,Caffeine,Cn1cnc2n(C)c(=O)n(C)c(=O)c12
+EX2,Fexofenadine,CC(C)(C(=O)O)c1ccc(cc1)C(O)CCCN1CCC(CC1)C(O)(c1ccccc1)c1ccccc1
+EX3,Acetaminophen,CC(=O)NC1=CC=C(O)C=C1
+EX4,Loperamide,CN(C)C(=O)C(CCN1CCC(O)(CC1)c1ccc(Cl)cc1)(c1ccccc1)c1ccccc1
+EX5,Quaternary ammonium,C[N+](C)(C)CCO

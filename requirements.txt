@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+torch-geometric
+transformers
+rdkit
+matplotlib
+seaborn
+tqdm
+catboost
+xgboost
+safetensors
+unimol-tools
