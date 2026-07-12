@@ -4,11 +4,6 @@ M4BBB is an interpretable multimodal deep learning framework for binary blood-br
 
 This repository is a clean submission package containing only the final M4BBB model code, final benchmark data, external independent test set, reproduction scripts, and webserver source code.
 
-## News
-
-- `2026-06`: Final flat-concatenation M4BBB model and webserver source code prepared for manuscript submission.
-- `2026-06`: External independent validation set and webserver downloadable datasets added.
-
 ## Directory Structure
 
 ```text
@@ -25,10 +20,10 @@ M4BBB-submission/
 
 ## Final Model Configuration
 
-The final model corresponds to:
+The released model is identified as:
 
 ```text
-exp_pre_new_full_fpcombo_d7_500_smarts_fp_sorted_nodesc_arch_flatconcat_rerun
+M4BBB v1.0
 ```
 
 The final configuration uses:
@@ -83,18 +78,18 @@ Large runtime assets are not committed to this repository. To reproduce the fina
 
 ```text
 models/molformer/MoLFormer-XL-both-10pct/
-data/embeddings_pre_new36/unimolv2_84m_embeddings.pkl
-data/embeddings_pre_new36/combined_fingerprints.pkl
-data/embeddings_pre_new/rdkit_descriptors_stats.pkl
-results/exp_pre_new_full_fpcombo_d7_500_smarts_fp_sorted_nodesc_arch_flatconcat_rerun/
-  brainpen_fold_0.pt
-  brainpen_fold_1.pt
-  brainpen_fold_2.pt
-  brainpen_fold_3.pt
-  brainpen_fold_4.pt
-  cv5_oof_predictions_with_meta_valid.tsv
-results/exp_pre_new_full_fpcombo_d7_500_smarts_fp_sorted_nodesc_arch_flatconcat_rerun_calibration/
-  temperature_fit_summary.tsv
+data/m4bbb_features/unimolv2_84m_embeddings.pkl
+data/m4bbb_features/combined_fingerprints.pkl
+data/m4bbb_features/rdkit_descriptors_stats.pkl
+results/m4bbb/
+  m4bbb_fold_0.pt
+  m4bbb_fold_1.pt
+  m4bbb_fold_2.pt
+  m4bbb_fold_3.pt
+  m4bbb_fold_4.pt
+  m4bbb_oof_predictions.tsv
+results/m4bbb_calibration/
+  m4bbb_temperature_calibration.tsv
 ```
 
 For public release, these large files should be distributed through a release archive, institutional server, or external data repository such as Zenodo.
@@ -124,7 +119,7 @@ After preparing final fold checkpoints, run ensemble inference with:
 python code/infer.py \
   --input_csv data/external_independent_test_set.csv \
   --output_dir results/external_inference \
-  --weights_dir results/exp_pre_new_full_fpcombo_d7_500_smarts_fp_sorted_nodesc_arch_flatconcat_rerun \
+  --weights_dir results/m4bbb \
   --graph_mode smarts_fragments \
   --graph_backbone gine-vn \
   --smiles_encoder_type molformer \

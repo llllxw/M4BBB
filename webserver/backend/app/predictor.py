@@ -78,7 +78,7 @@ class RealM4BBBPredictor(BasePredictor):
         ]
         missing = [path for path in required_files if not Path(path).exists()]
         for fold_idx in range(CONFIG.real_num_folds):
-            path = Path(CONFIG.real_weights_dir) / f"brainpen_fold_{fold_idx}.pt"
+            path = Path(CONFIG.real_weights_dir) / f"m4bbb_fold_{fold_idx}.pt"
             if not path.exists():
                 missing.append(str(path))
         if not Path(CONFIG.real_smiles_encoder_path).exists():

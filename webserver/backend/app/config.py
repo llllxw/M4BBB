@@ -20,7 +20,7 @@ class PropertyRange:
 class AppConfig:
     app_name: str = "M4BBB Web Server"
     model_name: str = "M4BBB"
-    model_version: str = "flatconcat-rerun-202606"
+    model_version: str = "1.0"
     model_mode: str = os.getenv("M4BBB_MODEL_MODE", "real").lower()
     api_prefix: str = "/api"
 
@@ -60,14 +60,14 @@ class AppConfig:
         "M4BBB_UNIMOL_CACHE_PATH",
         f"{DEFAULT_RUNTIME_ROOT}/unimol/unimolv2_84m_embeddings.pkl",
     )
-    real_training_dataset_path: str = os.getenv("M4BBB_TRAINING_DATASET", f"{DEFAULT_RUNTIME_ROOT}/data/Dataset.csv")
+    real_training_dataset_path: str = os.getenv("M4BBB_TRAINING_DATASET", f"{DEFAULT_RUNTIME_ROOT}/data/dataset.csv")
     real_temperature_summary_path: str = os.getenv(
         "M4BBB_TEMPERATURE_SUMMARY",
-        f"{DEFAULT_RUNTIME_ROOT}/calibration/temperature_fit_summary.tsv",
+        f"{DEFAULT_RUNTIME_ROOT}/calibration/m4bbb_temperature_calibration.tsv",
     )
     real_oof_predictions_path: str = os.getenv(
         "M4BBB_OOF_PREDICTIONS",
-        f"{DEFAULT_RUNTIME_ROOT}/weights/cv5_oof_predictions_with_meta_valid.tsv",
+        f"{DEFAULT_RUNTIME_ROOT}/weights/m4bbb_oof_predictions.tsv",
     )
     real_device: str = os.getenv("M4BBB_DEVICE", "cpu")
     real_batch_size: int = int(os.getenv("M4BBB_REAL_BATCH_SIZE", "32"))

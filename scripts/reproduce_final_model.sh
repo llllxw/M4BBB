@@ -10,9 +10,9 @@ export PYTHONUNBUFFERED=1
 export PYTORCH_CUDA_ALLOC_CONF="${PYTORCH_CUDA_ALLOC_CONF:-expandable_segments:True}"
 
 DATA_DIR="$ROOT/data"
-EMBED_DIR="$DATA_DIR/embeddings_pre_new36"
-PROCESSED_DIR="$DATA_DIR/processed_pre_new_full_d7_500_smarts_fp_sorted"
-RESULT_DIR="$ROOT/results/exp_pre_new_full_fpcombo_d7_500_smarts_fp_sorted_nodesc_arch_flatconcat_rerun"
+EMBED_DIR="$DATA_DIR/m4bbb_features"
+PROCESSED_DIR="$DATA_DIR/m4bbb_processed"
+RESULT_DIR="$ROOT/results/m4bbb"
 MOLFORMER_PATH="$ROOT/models/molformer/MoLFormer-XL-both-10pct"
 
 "$PYTHON_BIN" -u "$ROOT/code/preprocess_full_multimodal.py" \

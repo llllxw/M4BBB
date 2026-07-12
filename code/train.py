@@ -27,7 +27,7 @@ from smiles2graph import GRAPH_MODE_CHOICES, get_graph_feature_dims
 from trainer import evaluate_test_scores, evaluate_test_scores_with_gates, training_classing
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-PROCESSED_DIR = os.path.join(BASE_DIR, "data", "processed_pre_new_full_d7_500_smarts_fp_sorted")
+PROCESSED_DIR = os.path.join(BASE_DIR, "data", "m4bbb_processed")
 DEFAULT_RESULTS_DIR = os.path.join(BASE_DIR, "results")
 BASE_GATE_MODALITY_NAMES = ("smiles", "graph", "descriptor")
 BASE_HIER_DIAGNOSTIC_NAMES = (
@@ -801,7 +801,7 @@ def aggregate_cv_predictions(results_dir: str):
                     }
                 )
 
-    combined_path = os.path.join(results_dir, "cv5_oof_predictions.tsv")
+    combined_path = os.path.join(results_dir, "m4bbb_oof_predictions.tsv")
     with open(combined_path, "w", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=["fold", "index", "y_true", "y_score", "y_pred"], delimiter="\t")
         writer.writeheader()
@@ -973,7 +973,7 @@ def train_fold(fold_idx, args):
     best_epoch = None
     best_val_loss = None
     patience = 0
-    weights_path = os.path.join(args.output_dir, f"brainpen_fold_{fold_idx}.pt")
+    weights_path = os.path.join(args.output_dir, f"m4bbb_fold_{fold_idx}.pt")
 
     for epoch in range(args.num_epoch):
         train_loss = training_classing(

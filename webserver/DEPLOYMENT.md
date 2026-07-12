@@ -9,12 +9,12 @@ Prepare the final model assets on the deployment server:
 ```text
 /srv/m4bbb_runtime/
   code/                 # M4BBB inference code, including infer.py
-  weights/              # brainpen_fold_0.pt ... brainpen_fold_4.pt and cv5_oof_predictions_with_meta_valid.tsv
+  weights/              # m4bbb_fold_0.pt ... m4bbb_fold_4.pt and m4bbb_oof_predictions.tsv
   molformer/            # MoLFormer-XL-both-10pct model files
   descriptors/          # rdkit_descriptors_stats.pkl
   unimol/               # unimolv2_84m_embeddings.pkl
-  data/                 # Dataset.csv
-  calibration/          # temperature_fit_summary.tsv
+  data/                 # dataset.csv
+  calibration/          # m4bbb_temperature_calibration.tsv
   umap/                 # Optional UMAP coordinate TSV files
 ```
 

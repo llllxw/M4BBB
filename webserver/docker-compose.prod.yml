@@ -13,9 +13,9 @@ services:
       M4BBB_SMILES_ENCODER_PATH: /opt/m4bbb/molformer
       M4BBB_DESCRIPTOR_STATS_PATH: /opt/m4bbb/descriptors/rdkit_descriptors_stats.pkl
       M4BBB_UNIMOL_CACHE_PATH: /opt/m4bbb/unimol/unimolv2_84m_embeddings.pkl
-      M4BBB_TRAINING_DATASET: /opt/m4bbb/data/Dataset.csv
-      M4BBB_TEMPERATURE_SUMMARY: /opt/m4bbb/calibration/temperature_fit_summary.tsv
-      M4BBB_OOF_PREDICTIONS: /opt/m4bbb/weights/cv5_oof_predictions_with_meta_valid.tsv
+      M4BBB_TRAINING_DATASET: /opt/m4bbb/data/dataset.csv
+      M4BBB_TEMPERATURE_SUMMARY: /opt/m4bbb/calibration/m4bbb_temperature_calibration.tsv
+      M4BBB_OOF_PREDICTIONS: /opt/m4bbb/weights/m4bbb_oof_predictions.tsv
       M4BBB_UMAP_POSITIVE_COORDS: /opt/m4bbb/umap/umap_positive_train_vs_external_coordinates.tsv
       M4BBB_UMAP_NEGATIVE_COORDS: /opt/m4bbb/umap/umap_negative_train_vs_external_coordinates.tsv
       M4BBB_REAL_BATCH_SIZE: ${M4BBB_REAL_BATCH_SIZE:-32}

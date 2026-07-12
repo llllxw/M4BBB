@@ -17,9 +17,9 @@ from smiles2graph import GRAPH_MODE_CHOICES
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 DEFAULT_INPUT_CSV = os.path.join(DATA_DIR, "dataset.csv")
-DEFAULT_EMBED_DIR = os.path.join(DATA_DIR, "embeddings_pre_new36")
-DEFAULT_PROCESSED_DIR_A = os.path.join(DATA_DIR, "processed_pre_new_possplit_a")
-DEFAULT_PROCESSED_DIR_B = os.path.join(DATA_DIR, "processed_pre_new_possplit_b")
+DEFAULT_EMBED_DIR = os.path.join(DATA_DIR, "m4bbb_features")
+DEFAULT_PROCESSED_DIR_A = os.path.join(DATA_DIR, "m4bbb_possplit_a")
+DEFAULT_PROCESSED_DIR_B = os.path.join(DATA_DIR, "m4bbb_possplit_b")
 DEFAULT_FINGERPRINT_CACHE = os.path.join(DEFAULT_EMBED_DIR, "combined_fingerprints.pkl")
 
 
@@ -314,7 +314,7 @@ def main():
     rows = df.to_dict("records")
     conflicting_smiles = detect_conflicting_smiles(rows)
 
-    conflict_report_path = os.path.join(os.path.dirname(processed_dir_a), "pre_new_conflicting_smiles.tsv")
+    conflict_report_path = os.path.join(os.path.dirname(processed_dir_a), "m4bbb_conflicting_smiles.tsv")
     write_conflict_report(conflict_report_path, rows, conflicting_smiles)
     print(f"Detected {len(conflicting_smiles)} conflicting SMILES. Report saved to {conflict_report_path}")
 

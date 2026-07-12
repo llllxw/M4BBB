@@ -27,8 +27,8 @@ from smiles2graph import GRAPH_MODE_CHOICES
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 DEFAULT_INPUT_CSV = os.path.join(DATA_DIR, "dataset.csv")
-DEFAULT_EMBED_DIR = os.path.join(DATA_DIR, "embeddings_pre_new36")
-DEFAULT_PROCESSED_DIR = os.path.join(DATA_DIR, "processed_pre_new_full_d7_500_smarts_fp_sorted")
+DEFAULT_EMBED_DIR = os.path.join(DATA_DIR, "m4bbb_features")
+DEFAULT_PROCESSED_DIR = os.path.join(DATA_DIR, "m4bbb_processed")
 DEFAULT_FINGERPRINT_CACHE = os.path.join(DEFAULT_EMBED_DIR, "combined_fingerprints.pkl")
 
 

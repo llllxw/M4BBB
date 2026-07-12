@@ -35,7 +35,7 @@ from unimol2_features import generate_unimol2_proxy_embeddings, load_unimol2_emb
 
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-DEFAULT_EMBED_DIR = os.path.join(BASE_DIR, "data", "embeddings_pre_new36")
+DEFAULT_EMBED_DIR = os.path.join(BASE_DIR, "data", "m4bbb_features")
 DEFAULT_DESCRIPTOR_STATS = os.path.join(DEFAULT_EMBED_DIR, "rdkit_descriptors_stats.pkl")
 LEGACY_DESCRIPTOR_NAMES = [
     "MolWt",
@@ -772,7 +772,7 @@ def write_metrics(path: str, rows: List[dict], per_fold_scores: List[Dict[int, f
 
 
 def resolve_weight_paths(weights_dir: str, num_folds: int) -> List[str]:
-    paths = [os.path.join(weights_dir, f"brainpen_fold_{fold_idx}.pt") for fold_idx in range(num_folds)]
+    paths = [os.path.join(weights_dir, f"m4bbb_fold_{fold_idx}.pt") for fold_idx in range(num_folds)]
     missing = [path for path in paths if not os.path.exists(path)]
     if missing:
         raise FileNotFoundError(

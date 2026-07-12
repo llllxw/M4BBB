@@ -238,7 +238,7 @@ def main():
 
     batch = make_data(args.smiles, tokenizer, graph_map, descriptor_map, unimol_map, fingerprint_map, args).to(device)
     model = build_model(build_model_args(args)).to(device)
-    checkpoint_path = os.path.join(args.weights_dir, f"brainpen_fold_{int(args.fold)}.pt")
+    checkpoint_path = os.path.join(args.weights_dir, f"m4bbb_fold_{int(args.fold)}.pt")
     model.load_state_dict(torch.load(checkpoint_path, map_location=device, weights_only=False))
     model.eval()
 
